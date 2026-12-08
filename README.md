@@ -1,8 +1,6 @@
 # git_voor_jonge_tieners
 
-Branch|[![Travis CI logo](pics/TravisCI.png)](https://travis-ci.org)
----|---
-`master`|[![Build Status](https://travis-ci.org/richelbilderbeek/git_voor_jonge_tieners.svg?branch=master)](https://travis-ci.org/richelbilderbeek/git_voor_jonge_tieners)
+Website: [https://richelbilderbeek.github.io/git_voor_jonge_tieners/](https://richelbilderbeek.github.io/git_voor_jonge_tieners/)
 
 Lesmateriaal om git te leren, geschreven voor jonge tieners
 
@@ -41,7 +39,7 @@ Hier een overzichtje:
 
 Hieronder wordt het preciezer uitgelegd.
 
-![git basis](git_basis.png)
+![git basis](docs/git_basis.png)
 
 Je kunt ook een video bekijken: [YouTube](https://youtu.be/lzIYHH5JbmM), [download](http://richelbilderbeek.nl/git_voor_jonge_tieners.ogv)
 
@@ -51,11 +49,10 @@ Om de vorige persoon weg te halen (op Windows):
 
  * Klik op de Windows toets, type 'Referentiebeheer'
 
-![](referentie_beheer.png)
+![](docs/referentie_beheer.png)
 
  * Klik op 'Windows Credentials'
  * Zoek 'GitHub' en doe daar 'Verwijderen'
-
 
 Om in te stellen wie je bent:
 
@@ -90,7 +87,6 @@ Om in die map te gaan (en dat wil je!), doe je:
 cd djog_nanos_2018
 ```
 
-
 ## 2. `git add` en `git commit`: jouw veranderingen opslaan
 
 In de folder `djog_nanos_2018` doe je:
@@ -120,15 +116,13 @@ git pull
 
 ## 5. `git status`: kijken op welke branch je zit
 
-![](git_branches.png)
+![](docs/git_branches.png)
 
 ```
 git status
 ```
 
 ## 6. `git checkout richel`: ga naar jouw branch
-
-
 
 In de folder `djog_nanos_2018` doe je:
 
@@ -163,4 +157,3 @@ git merge develop
 
  * [C++ voor jonge tieners](https://github.com/richelbilderbeek/cpp_voor_jonge_tieners)
  * [Learn git branching](https://github.com/pcottle/learnGitBranching)
-
